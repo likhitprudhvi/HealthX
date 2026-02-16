@@ -1,4 +1,4 @@
-# 🩺 HealthX Website
+#  HealthX Website
 
 HealthX is a Java-based web application that allows users to:
 
@@ -34,7 +34,4 @@ This project is built using **Java Servlets, JSP/HTML, CSS, and MySQL**.
 - Apache Tomcat
 - Eclipse IDE
 
----
-
-## 📂 Project Structure
 
